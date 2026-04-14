@@ -46,7 +46,7 @@ export default function Home() {
             <span className="bg-gradient-to-r from-violet-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent text-glow">TOOL BASED PROJECT</span>
           </h1>
           <div className="mb-5 space-y-1">
-            <p className="text-2xl md:text-3xl font-extrabold tracking-widest text-foreground uppercase">
+            <p className="md:text-3xl font-extrabold tracking-widest text-foreground uppercase text-[3px]">
               TOOL BASED PROJECT
             </p>
             <p className="text-sm md:text-base font-semibold tracking-widest text-violet-300 uppercase">
