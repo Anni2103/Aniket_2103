@@ -49,7 +49,7 @@ export default function Home() {
             <p className="md:text-3xl font-extrabold tracking-widest text-foreground uppercase text-[3px]">
               TOOL BASED PROJECT
             </p>
-            <p className="text-sm md:text-base font-semibold tracking-widest text-violet-300 uppercase">
+            <p className="md:text-base font-semibold tracking-widest text-violet-300 uppercase text-[26px]">
               UNDER THE GUIDANCE OF MISS GARGI MAM
             </p>
             <p className="text-sm md:text-base font-bold tracking-[0.25em] text-cyan-300 uppercase">
