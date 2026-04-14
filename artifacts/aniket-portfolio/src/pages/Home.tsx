@@ -43,9 +43,7 @@ export default function Home() {
             Developer & Creator
           </div>
           <h1 className="text-5xl md:text-7xl font-black mb-3 leading-tight">
-            <span className="bg-gradient-to-r from-violet-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent text-glow">
-              ANIKET SINGH
-            </span>
+            <span className="bg-gradient-to-r from-violet-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent text-glow">TOOL BASED PROJECT</span>
           </h1>
           <div className="mb-5 space-y-1">
             <p className="text-2xl md:text-3xl font-extrabold tracking-widest text-foreground uppercase">
@@ -88,7 +86,6 @@ export default function Home() {
           </div>
         </motion.div>
       </section>
-
       {/* Pages Grid */}
       <section className="max-w-7xl mx-auto px-4 pb-16">
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}>
@@ -115,7 +112,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
       {/* About strip */}
       <section className="glass border-t border-white/5 py-10 px-4">
         <div className="max-w-4xl mx-auto text-center">
