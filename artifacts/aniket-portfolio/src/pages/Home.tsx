@@ -42,14 +42,22 @@ export default function Home() {
             <Zap size={14} className="text-violet-400" />
             Developer & Creator
           </div>
-          <h1 className="text-5xl md:text-7xl font-black mb-4 leading-tight">
+          <h1 className="text-5xl md:text-7xl font-black mb-3 leading-tight">
             <span className="bg-gradient-to-r from-violet-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent text-glow">
               ANIKET SINGH
             </span>
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-4">
-            Full-Stack Developer | React Enthusiast | Creative Technologist
-          </p>
+          <div className="mb-5 space-y-1">
+            <p className="text-2xl md:text-3xl font-extrabold tracking-widest text-foreground uppercase">
+              TOOL BASED PROJECT
+            </p>
+            <p className="text-sm md:text-base font-semibold tracking-widest text-violet-300 uppercase">
+              UNDER THE GUIDANCE OF MISS GARGI MAM
+            </p>
+            <p className="text-sm md:text-base font-bold tracking-[0.25em] text-cyan-300 uppercase">
+              ANIKET SINGH
+            </p>
+          </div>
           <p className="text-base text-muted-foreground/70 max-w-xl mx-auto mb-10">
             I craft modern, interactive web experiences with cutting-edge technologies.
             Passionate about beautiful UI, clean code, and innovative solutions.

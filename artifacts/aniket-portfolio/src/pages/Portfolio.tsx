@@ -14,9 +14,6 @@ const skills = [
   { name: "HTML/CSS", level: 95, category: "Frontend", color: "from-orange-500 to-red-500" },
   { name: "TailwindCSS", level: 88, category: "Frontend", color: "from-cyan-400 to-teal-500" },
   { name: "Node.js", level: 78, category: "Backend", color: "from-green-500 to-emerald-600" },
-  { name: "Express.js", level: 75, category: "Backend", color: "from-emerald-500 to-green-600" },
-  { name: "PostgreSQL", level: 70, category: "Database", color: "from-blue-400 to-indigo-500" },
-  { name: "MongoDB", level: 72, category: "Database", color: "from-green-400 to-lime-500" },
   { name: "Git/GitHub", level: 85, category: "Tools", color: "from-gray-500 to-slate-600" },
   { name: "Figma", level: 65, category: "Design", color: "from-purple-500 to-violet-600" },
   { name: "Python", level: 68, category: "Backend", color: "from-yellow-500 to-amber-600" },
@@ -32,8 +29,8 @@ const projects = [
 ];
 
 const experience = [
-  { role: "Frontend Developer Intern", company: "TechStartup Pvt. Ltd.", period: "Jan 2024 – Jun 2024", desc: "Built responsive UIs with React and TailwindCSS. Improved load time by 40% through code optimization." },
-  { role: "Freelance Web Developer", company: "Self-Employed", period: "2023 – Present", desc: "Delivered 10+ web projects for clients. Specialized in React, Node.js, and database design." },
+  { role: "Frontend Developer Intern", period: "Jan 2024 – Jun 2024", desc: "Built responsive UIs with React and TailwindCSS. Improved load time by 40% through code optimization." },
+  { role: "Freelance Web Developer", period: "2023 – Present", desc: "Delivered 10+ web projects. Learner of React, Node.js, and modern web technologies." },
 ];
 
 const accounts = [
@@ -50,7 +47,7 @@ export default function Portfolio() {
   const [feedbackSent, setFeedbackSent] = useState(false);
   const [skillCategory, setSkillCategory] = useState("All");
 
-  const categories = ["All", "Frontend", "Backend", "Database", "Tools", "Design"];
+  const categories = ["All", "Frontend", "Backend", "Tools", "Design"];
   const filteredSkills = skillCategory === "All" ? skills : skills.filter(s => s.category === skillCategory);
 
   const tabs = [
@@ -87,7 +84,7 @@ export default function Portfolio() {
             <h1 className="text-3xl md:text-4xl font-black mb-2 bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent">
               ANIKET SINGH
             </h1>
-            <p className="text-lg font-medium text-foreground mb-2">Full-Stack Developer & React Specialist</p>
+            <p className="text-lg font-medium text-foreground mb-2">Full-Stack Developer & React Learner</p>
             <p className="text-muted-foreground text-sm mb-4 max-w-lg">
               I'm a passionate developer from India with expertise in modern web technologies.
               I love building sleek, performant applications that solve real-world problems.
@@ -132,7 +129,7 @@ export default function Portfolio() {
               <h3 className="font-semibold text-foreground mb-3 flex items-center gap-2"><User size={16} className="text-violet-400" /> About Me</h3>
               <p className="text-sm text-muted-foreground leading-relaxed mb-4">
                 Hi! I'm Aniket Singh, a dedicated full-stack web developer with a deep passion for creating elegant digital experiences.
-                I specialize in React ecosystem, TypeScript, and modern backend technologies.
+                I am a learner of the React ecosystem, TypeScript, and modern web technologies.
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 My journey began with curiosity about how websites work, which quickly evolved into a full-blown passion for software development.
